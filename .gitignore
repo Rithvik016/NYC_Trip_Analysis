@@ -1,0 +1,16 @@
+# Data files (regenerated from notebook / downloaded from Kaggle — see README)
+train.csv
+train2.csv
+train2_with_weather.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
